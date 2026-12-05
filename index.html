@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laxmi Acharya | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            background: #181818;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #ff4d4d;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #ff4d4d;
+        }
+
+        section {
+            padding: 90px 10%;
+        }
+
+        .home {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .home h1 {
+            font-size: 55px;
+            margin-bottom: 10px;
+        }
+
+        .home h1 span {
+            color: #ff4d4d;
+        }
+
+        .home h2 {
+            color: #ccc;
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        .home p {
+            max-width: 600px;
+            color: #aaa;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #ff4d4d;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-right: 10px;
+        }
+
+        .btn:hover {
+            background: #e63232;
+        }
+
+        .section-title {
+            font-size: 35px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .section-title span {
+            color: #ff4d4d;
+        }
+
+        .about, .skills, .projects, .contact {
+            background: #181818;
+            margin-bottom: 15px;
+            border-radius: 10px;
+        }
+
+        .about p {
+            color: #bbb;
+            max-width: 800px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .education {
+            text-align: center;
+            margin-top: 25px;
+            color: #ccc;
+        }
+
+        .skill-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .skill {
+            background: #292929;
+            padding: 15px 30px;
+            border-radius: 7px;
+            border: 1px solid #ff4d4d;
+        }
+
+        .project-card {
+            background: #292929;
+            padding: 25px;
+            border-radius: 10px;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .project-card h3 {
+            color: #ff4d4d;
+            margin-bottom: 10px;
+        }
+
+        .project-card p {
+            color: #bbb;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 15px 0;
+            color: #ccc;
+        }
+
+        .contact a {
+            color: #ff4d4d;
+            text-decoration: none;
+        }
+
+        .social-links {
+            margin-top: 25px;
+        }
+
+        .social-links a {
+            display: inline-block;
+            margin: 10px;
+            padding: 10px 20px;
+            border: 1px solid #ff4d4d;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #181818;
+            color: #888;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 13px;
+            }
+
+            section {
+                padding: 65px 7%;
+            }
+
+            .home h1 {
+                font-size: 38px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="logo">Laxmi.</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section class="home" id="home">
+        <div>
+            <h2>Hello, I'm</h2>
+            <h1><span>Laxmi</span> Acharya</h1>
+            <h2>Aspiring Software Developer</h2>
+
+            <p>
+                I am an IT student passionate about technology,
+                programming, and creating meaningful digital
+                experiences. I enjoy learning new skills and
+                building projects that solve real-world problems.
+            </p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+            <a href="#about" class="btn">Explore More</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <p>
+            My name is Laxmi Acharya. I am a BSc CSIT student
+            at Himalaya College of Engineering, Nepal.
+
+            I am interested in software development and
+            full-stack web development. I believe in continuous
+            learning, creativity, and improving my technical
+            skills through practical experience.
+        </p>
+
+        <div class="education">
+            <h3>Education</h3>
+            <p>BSc CSIT</p>
+            <p>Himalaya College of Engineering</p>
+            <p>Kathmandu, Nepal</p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills" id="skills">
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <div class="skill-container">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">C Programming</div>
+            <div class="skill">Python</div>
+            <div class="skill">Git & GitHub</div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects" id="projects">
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <div class="project-card">
+            <h3>E-commerce Website</h3>
+            <p>
+                An academic project idea focused on developing
+                an online shopping platform for clothing and
+                fashion products.
+            </p>
+            <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <p>Let's connect and create something amazing!</p>
+
+        <p>
+            Email:
+            <a href="mailto:laxmiahaya4096@gmial.com">
+                laxmiahaya4096@gmial.com
+            </a>
+        </p>
+
+        <div class="social-links">
+            <a href="https://github.com/your-username"
+               target="_blank" rel="noopener noreferrer">
+                GitHub
+            </a>
+
+            <a href="https://www.linkedin.com/in/your-username/"
+               target="_blank" rel="noopener noreferrer">
+                LinkedIn
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Laxmi Acharya. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
